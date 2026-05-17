@@ -1,0 +1,10 @@
+# IDEs
+.vs/
+.idea/
+
+# Build artifacts
+bin/
+obj/
+
+# Trash
+*.user
